@@ -1,0 +1,4 @@
+[tools]
+bun = "1.4.5"
+# The cf CLI (Cloudflare) does not run on Bun, so cf-node.sh runs it on Node.js.
+node = "24.23.0"

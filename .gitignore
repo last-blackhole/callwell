@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+dist/
+
+# Secrets. OPENAI_API_KEY lives in .dev.vars for local development.
+.env
+.env.*
+.dev.vars*
+!.dev.vars.example
+
+# Cloudflare (cf CLI build output, generated types, local state)
+.cloudflare/
+.wrangler/
